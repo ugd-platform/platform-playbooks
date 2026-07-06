@@ -1,0 +1,11 @@
+repository: platform-playbooks
+owner: ugd-platform/platform-team
+maintainers:
+- '@ugd-platform/platform-team'
+tier: Tier 1
+criticality: High
+dependencies: []
+consumers:
+- SRE
+- Platform Engineers
+status: active
